@@ -120,5 +120,6 @@ def generate_launch_description():
                 tb3_param_dir,
                 {'namespace': namespace}],
             arguments=['-i', usb_port],
+            remappings=[('/tf', 'tf'), ('/tf_static', 'tf_static')],
             output='screen'),
     ])
