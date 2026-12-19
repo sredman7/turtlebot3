@@ -1,7 +1,7 @@
 /**:
   turtlebot3_node:
     ros__parameters:
-      namespace: ""
+      namespace: "tb1"
       enable_stamped_cmd_vel: true
 
       opencr:
