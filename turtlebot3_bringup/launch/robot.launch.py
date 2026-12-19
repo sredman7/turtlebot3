@@ -116,7 +116,7 @@ def generate_launch_description():
         Node(
             package='turtlebot3_node',
             executable='turtlebot3_ros',
-            namespace=namespace,
+            namespace=LaunchConfiguration(namespace),
             parameters=[
                 tb3_param_dir,
                 {'odometry.frame_id': 'odom'},
