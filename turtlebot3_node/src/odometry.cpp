@@ -72,10 +72,10 @@ Odometry::Odometry(
     name_space_,
     std::string(""));
 
-  if (name_space_ != "") {
-    frame_id_of_odometry_ = name_space_ + "/" + frame_id_of_odometry_;
-    child_frame_id_of_odometry_ = name_space_ + "/" + child_frame_id_of_odometry_;
-  }
+  // if (name_space_ != "") {
+  //   frame_id_of_odometry_ = name_space_ + "/" + frame_id_of_odometry_;
+  //   child_frame_id_of_odometry_ = name_space_ + "/" + child_frame_id_of_odometry_;
+  // }
 
   auto qos = rclcpp::QoS(rclcpp::KeepLast(10));
   odom_pub_ = nh_->create_publisher<nav_msgs::msg::Odometry>("odom", qos);

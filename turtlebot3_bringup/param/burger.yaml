@@ -1,7 +1,7 @@
 /**:
   turtlebot3_node:
     ros__parameters:
-      namespace: "tb1"
+
       enable_stamped_cmd_vel: true
 
       opencr:
@@ -29,8 +29,6 @@
 /**:
   diff_drive_controller:
     ros__parameters:
-
-      tf_frame_prefix_enable: false
 
       odometry:
         publish_tf: true
