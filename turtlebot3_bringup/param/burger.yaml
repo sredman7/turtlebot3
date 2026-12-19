@@ -30,9 +30,6 @@
   diff_drive_controller:
     ros__parameters:
 
-      tf_frame_prefix_enable: false
-      tf_frame_prefix: ""
-
       odometry:
         publish_tf: true
         use_imu: true

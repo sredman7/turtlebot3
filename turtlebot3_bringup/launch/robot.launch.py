@@ -116,9 +116,11 @@ def generate_launch_description():
         Node(
             package='turtlebot3_node',
             executable='turtlebot3_ros',
+            namespace=namespace,
             parameters=[
                 tb3_param_dir,
-                {'namespace': namespace}],
+                {'odometry.frame_id': 'odom'},
+                {'odometry.child_frame_id': 'base_footprint'}],
             arguments=['-i', usb_port],
             remappings=[('/tf', 'tf'), ('/tf_static', 'tf_static')],
             output='screen'),
