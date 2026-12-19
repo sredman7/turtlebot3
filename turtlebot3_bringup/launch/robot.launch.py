@@ -97,6 +97,8 @@ def generate_launch_description():
             default_value=namespace,
             description='Namespace for nodes'),
 
+        PushRosNamespace(namespace),
+
         IncludeLaunchDescription(
             PythonLaunchDescriptionSource(
                 [ThisLaunchFileDir(), '/turtlebot3_state_publisher.launch.py']),
@@ -114,11 +116,9 @@ def generate_launch_description():
         Node(
             package='turtlebot3_node',
             executable='turtlebot3_ros',
-            namespace='tb1',
             parameters=[
                 tb3_param_dir,
-                {'odometry.frame_id': 'odom'},
-                {'odometry.child_frame_id': 'base_footprint'}],
+                {'namespace': namespace}],
             arguments=['-i', usb_port],
             remappings=[('/tf', 'tf'), ('/tf_static', 'tf_static')],
             output='screen'),
